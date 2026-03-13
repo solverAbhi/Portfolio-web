@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Your Portfolio Code</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .section {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+        .section h2 {
+            color: #333;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .file-list {
+            list-style: none;
+        }
+        .file-item {
+            background: white;
+            padding: 15px 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s;
+        }
+        .file-item:hover {
+            border-color: #667eea;
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+        .file-name {
+            font-weight: 600;
+            color: #333;
+            font-family: 'Courier New', monospace;
+        }
+        .file-size {
+            color: #667eea;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+        .badge {
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: 600;
+        }
+        .badge-star {
+            background: #f59e0b;
+        }
+        .instructions {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .instructions h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        .instructions ol {
+            margin-left: 20px;
+            color: #856404;
+        }
+        .instructions li {
+            margin: 8px 0;
+        }
+        .path {
+            background: #333;
+            color: #0f0;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-family: monospace;
+            display: inline-block;
+            margin: 10px 0;
+        }
+        .deployment-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .option-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #667eea;
+            text-align: center;
+        }
+        .option-card h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .option-card .price {
+            font-size: 2em;
+            font-weight: bold;
+            color: #10b981;
+            margin: 10px 0;
+        }
+        code {
+            background: #f1f5f9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📦 Your Portfolio Code</h1>
+        <p class="subtitle">Everything is ready! Download and deploy anywhere.</p>
+
+        <div class="instructions">
+            <h3>🔍 How to Access Files in Emergent:</h3>
+            <ol>
+                <li><strong>Look for the File Explorer/Browser</strong> in the left sidebar of Emergent interface</li>
+                <li><strong>Navigate to:</strong> <span class="path">/app/</span></li>
+                <li><strong>You'll see all the files listed below</strong></li>
+                <li><strong>Right-click any file</strong> → Select "Download"</li>
+            </ol>
+            <p style="margin-top: 15px; font-weight: 600;">OR use the terminal: <code>ls /app/</code> to see all files</p>
+        </div>
+
+        <div class="section">
+            <h2>📥 Download Packages</h2>
+            <ul class="file-list">
+                <li class="file-item">
+                    <div>
+                        <div class="file-name">portfolio-complete.tar.gz</div>
+                        <div style="font-size: 0.9em; color: #666; margin-top: 5px;">Complete package with everything</div>
+                    </div>
+                    <div style="display: flex; gap: 10px; align-items: center;">
+                        <span class="badge badge-star">⭐ RECOMMENDED</span>
+                        <span class="file-size">245 KB</span>
+                    </div>
+                </li>
+                <li class="file-item">
+                    <div>
+                        <div class="file-name">frontend-only.tar.gz</div>
+                        <div style="font-size: 0.9em; color: #666; margin-top: 5px;">React application only</div>
+                    </div>
+                    <span class="file-size">237 KB</span>
+                </li>
+                <li class="file-item">
+                    <div>
+                        <div class="file-name">backend-only.tar.gz</div>
+                        <div style="font-size: 0.9em; color: #666; margin-top: 5px;">FastAPI server only</div>
+                    </div>
+                    <span class="file-size">4.5 KB</span>
+                </li>
+                <li class="file-item">
+                    <div>
+                        <div class="file-name">documentation.tar.gz</div>
+                        <div style="font-size: 0.9em; color: #666; margin-top: 5px;">All deployment guides</div>
+                    </div>
+                    <span class="file-size">8.3 KB</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📚 Documentation Files (Individual)</h2>
+            <ul class="file-list">
+                <li class="file-item">
+                    <div class="file-name">DOWNLOAD_INDEX.md</div>
+                    <span class="badge">START HERE</span>
+                </li>
+                <li class="file-item">
+                    <div class="file-name">DEPLOYMENT_GUIDE.md</div>
+                    <span class="file-size">6.4 KB</span>
+                </li>
+                <li class="file-item">
+                    <div class="file-name">FREE_DEPLOYMENT_GUIDE.md</div>
+                    <span class="file-size">7.0 KB</span>
+                </li>
+                <li class="file-item">
+                    <div class="file-name">contracts.md</div>
+                    <span class="file-size">6.3 KB</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📁 Source Code Folders</h2>
+            <ul class="file-list">
+                <li class="file-item">
+                    <div>
+                        <div class="file-name">/app/frontend/</div>
+                        <div style="font-size: 0.9em; color: #666; margin-top: 5px;">React app with all components</div>
+                    </div>
+                    <span class="badge">FOLDER</span>
+                </li>
+                <li class="file-item">
+                    <div>
+                        <div class="file-name">/app/backend/</div>
+                        <div style="font-size: 0.9em; color: #666; margin-top: 5px;">FastAPI server with routes</div>
+                    </div>
+                    <span class="badge">FOLDER</span>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🚀 FREE Deployment Options</h2>
+            <div class="deployment-options">
+                <div class="option-card">
+                    <h4>Vercel + Render</h4>
+                    <div class="price">$0</div>
+                    <p style="color: #666; font-size: 0.9em;">Frontend on Vercel<br>Backend on Render<br>MongoDB Atlas</p>
+                </div>
+                <div class="option-card">
+                    <h4>Railway</h4>
+                    <div class="price">$0</div>
+                    <p style="color: #666; font-size: 0.9em;">All-in-one platform<br>$5 free credit/month<br>Easy setup</p>
+                </div>
+                <div class="option-card">
+                    <h4>Netlify + Fly.io</h4>
+                    <div class="price">$0</div>
+                    <p style="color: #666; font-size: 0.9em;">Alternative option<br>Good performance<br>Free tier</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="instructions" style="background: #d1fae5; border-color: #10b981;">
+            <h3 style="color: #065f46;">✅ What You're Getting:</h3>
+            <ul style="margin-left: 20px; color: #065f46; margin-top: 10px;">
+                <li>✅ 12 Projects showcased with filtering</li>
+                <li>✅ 5 Professional certifications</li>
+                <li>✅ 8 Achievements and awards</li>
+                <li>✅ Working contact form with backend</li>
+                <li>✅ Modern responsive design</li>
+                <li>✅ Complete deployment guides</li>
+                <li>✅ Production-ready code</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>💡 Quick Commands (If using terminal):</h2>
+            <div style="background: #1e293b; color: #e2e8f0; padding: 20px; border-radius: 8px; font-family: monospace; font-size: 0.9em;">
+                <div style="margin: 10px 0;"># List all files in /app/</div>
+                <div style="color: #22d3ee;">ls -lh /app/*.tar.gz</div>
+                <br>
+                <div style="margin: 10px 0;"># View available documentation</div>
+                <div style="color: #22d3ee;">ls -lh /app/*.md</div>
+                <br>
+                <div style="margin: 10px 0;"># Create a copy in home directory (if needed)</div>
+                <div style="color: #22d3ee;">cp /app/portfolio-complete.tar.gz ~/</div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; padding: 20px; background: #667eea; color: white; border-radius: 10px;">
+            <h3 style="margin-bottom: 10px;">🎉 Your Portfolio is Ready!</h3>
+            <p>Download the files and deploy for FREE in ~10 minutes</p>
+        </div>
+    </div>
+</body>
+</html>
